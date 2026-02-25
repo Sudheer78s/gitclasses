@@ -2,10 +2,7 @@
 using namespace std;
 
 int main(){
-
-cout<<"gitHub";
-
-
-
-    return 0;
+cout<<"gitHub";  
+cout<<"GITHUB";
+  return 0;
 }
